@@ -1,2 +1,21 @@
-# bhagat-singh-tribute-page
-A modern tribute page dedicated to Bhagat Singh, built using HTML and CSS, highlighting his life, achievements, and contributions to India's independence movement.
+
+# Bhagat Singh Tribute Page
+
+A tribute webpage dedicated to Bhagat Singh, one of India's greatest freedom fighters.
+
+## Features
+
+* Responsive Design
+* Biography
+* Achievements
+* Modern UI using HTML and CSS
+
+## Technologies Used
+
+* HTML5
+* CSS3
+
+## Author
+
+Shubha M R
+Aspiring Java Full Stack Developer
